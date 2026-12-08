@@ -1,0 +1,20 @@
+{
+  "name": "grpc_requests",
+  "package": "grpc_requests",
+  "version": "1.0.0",
+  "title": "مكتبة grpc_requests — مكتبة grpc_requests للغة APL للغة APL",
+  "description": "مكتبة grpc_requests للغة APL. كلمات عربية للغة APL تلف حزمة grpc_requests.",
+  "entry": "grpc_requests_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grpc_requests"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grpc_requests"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grpc_requests"
+}
